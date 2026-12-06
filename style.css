@@ -211,7 +211,7 @@ footer p {
     border-top: 4px solid white;
     border-bottom: 4px solid white;
     border-left: 4px solid white;
-    border-right: 4px solid white;
+    border-right: 2px solid white;
 }
 
 /* Page 6: top, bottom and right edge */
@@ -219,7 +219,7 @@ footer p {
     border-top: 4px solid white;
     border-bottom: 4px solid white;
     border-right: 4px solid white;
-    border-left: 4px solid white;
+    border-left: 2px solid white;
 }
 
 /* Page 7: top, bottom and left edge */
