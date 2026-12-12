@@ -411,7 +411,7 @@ footer p {
     .trinket-button {
         position: absolute;
 
-        top: -110px;
+        top: -50px;
         left: 50%;
 
         width: 75px;
@@ -423,21 +423,21 @@ footer p {
 
     .trinket-top {
         left: calc(50% - 85px);
-        top: -110px;
+        top: -50px;
 
         transform: translateX(-50%);
     }
 
     #trinket01 {
         left: 50%;
-        top: -110px;
+        top: -50px;
 
         transform: translateX(-50%);
     }
 
     .trinket-bottom {
         left: calc(50% + 85px);
-        top: -110px;
+        top: -50px;
 
         transform: translateX(-50%);
     }
