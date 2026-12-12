@@ -417,7 +417,7 @@ footer p {
 
     /* CENTRE: trinket-03.png */
     #trinket01 {
-        left: 50%;
+        left: calc(50% - 0px);
     }
 
     /* RIGHT: trinket-01.png */
