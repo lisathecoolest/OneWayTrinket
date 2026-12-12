@@ -426,3 +426,16 @@ footer p {
     }
 
 }
+
+/*  MIDDLE TRINKET ALIGNMENT MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    #trinket01 {
+        left: calc(50% - 70px);
+        bottom: -115px !important;
+        top: auto !important;
+        transform: translate(-50%, 60px);
+    }
+
+}
