@@ -396,30 +396,31 @@ footer p {
 
 @media screen and (max-width: 600px) {
 
-    .book-stage {
-        position: relative;
-        margin-bottom: 130px;
-    }
+   .book-stage {
+    position: relative;
+    margin-bottom: 130px;
+}
 
-    .trinket-button {
-        position: absolute;
-        top: auto;
-        bottom: -115px;
-        left: 50%;
-        width: 65px;
-        transform: translateX(-50%);
-    }
+.trinket-button {
+    position: absolute;
+    top: auto !important;
+    bottom: -115px;
+    width: 65px;
+    transform: translateX(-50%);
+}
 
-    .trinket-top {
-        left: calc(50% - 80px);
-    }
+/* LEFT TRINKET */
+.trinket-top {
+    left: calc(50% - 80px);
+}
 
-    #trinket01 {
-        left: 50%;
-    }
+/* CENTRE TRINKET */
+#trinket01 {
+    left: 50%;
+}
 
-    .trinket-bottom {
-        left: calc(50% + 80px);
-    }
-
+/* RIGHT TRINKET */
+.trinket-bottom {
+    left: calc(50% + 80px);
+}
 }
