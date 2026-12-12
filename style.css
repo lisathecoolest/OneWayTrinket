@@ -396,31 +396,33 @@ footer p {
 
 @media screen and (max-width: 600px) {
 
-   .book-stage {
-    position: relative;
-    margin-bottom: 130px;
-}
+    .book-stage {
+        position: relative;
+        margin-bottom: 130px;
+    }
 
-.trinket-button {
-    position: absolute;
-    top: auto !important;
-    bottom: -115px;
-    width: 65px;
-    transform: translateX(-50%);
-}
+    /* ALL THREE TRINKETS */
+    .trinket-button {
+        position: absolute;
+        top: auto !important;
+        bottom: -115px !important;
+        width: 65px;
+        transform: translateX(-50%);
+    }
 
-/* LEFT TRINKET */
-.trinket-top {
-    left: calc(50% - 80px);
-}
+    /* LEFT: trinket-02.png */
+    #trinket02 {
+        left: calc(50% - 80px);
+    }
 
-/* CENTRE TRINKET */
-#trinket01 {
-    left: 50%;
-}
+    /* CENTRE: trinket-03.png */
+    #trinket01 {
+        left: 50%;
+    }
 
-/* RIGHT TRINKET */
-.trinket-bottom {
-    left: calc(50% + 80px);
-}
+    /* RIGHT: trinket-01.png */
+    #trinket03 {
+        left: calc(50% + 80px);
+    }
+
 }
