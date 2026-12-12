@@ -396,50 +396,30 @@ footer p {
 
 @media screen and (max-width: 600px) {
 
-    /* space above READ THE STORY */
-
-    .flipbook-section {
-        padding-top: 20px;
-    }
-
-    /* trinkets out of the book area */
-
     .book-stage {
         position: relative;
+        margin-bottom: 130px;
     }
 
     .trinket-button {
         position: absolute;
-
-        top: -50px;
+        top: auto;
+        bottom: -115px;
         left: 50%;
-
-        width: 75px;
-
+        width: 65px;
         transform: translateX(-50%);
     }
 
-    /* arranging all trinkets horizontally */
-
     .trinket-top {
-        left: calc(50% - 85px);
-        top: -50px;
-
-        transform: translateX(-50%);
+        left: calc(50% - 80px);
     }
 
     #trinket01 {
         left: 50%;
-        top: -50px;
-
-        transform: translateX(-50%);
     }
 
     .trinket-bottom {
-        left: calc(50% + 85px);
-        top: -50px;
-
-        transform: translateX(-50%);
+        left: calc(50% + 80px);
     }
 
 }
