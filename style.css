@@ -389,3 +389,57 @@ footer p {
     80%  { transform: rotate(5deg); }
     100% { transform: rotate(0deg); }
 }
+
+/* =================================
+   MOBILE TRINKET POSITIONING
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* space above READ THE STORY */
+
+    .flipbook-section {
+        padding-top: 20px;
+    }
+
+    /* trinkets out of the book area */
+
+    .book-stage {
+        position: relative;
+    }
+
+    .trinket-button {
+        position: absolute;
+
+        top: -110px;
+        left: 50%;
+
+        width: 75px;
+
+        transform: translateX(-50%);
+    }
+
+    /* arranging all trinkets horizontally */
+
+    .trinket-top {
+        left: calc(50% - 85px);
+        top: -110px;
+
+        transform: translateX(-50%);
+    }
+
+    #trinket01 {
+        left: 50%;
+        top: -110px;
+
+        transform: translateX(-50%);
+    }
+
+    .trinket-bottom {
+        left: calc(50% + 85px);
+        top: -110px;
+
+        transform: translateX(-50%);
+    }
+
+}
