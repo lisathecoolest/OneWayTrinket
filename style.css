@@ -432,8 +432,8 @@ footer p {
 @media screen and (max-width: 600px) {
 
     #trinket01 {
-        left: calc(50% - 70px);
-        bottom: -115px !important;
+        left: calc(50% -45px);
+        bottom: -100px !important;
         top: auto !important;
         transform: translate(-50%, 60px);
     }
