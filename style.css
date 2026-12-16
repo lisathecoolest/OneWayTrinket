@@ -449,7 +449,7 @@ footer p {
 
     #trinket01 {
         left: calc(50% - 0px);
-        bottom: -80px !important;
+        bottom: -70px !important;
         top: auto !important;
         transform: translate(-50%, 60px);
     }
