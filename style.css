@@ -270,6 +270,22 @@ footer p {
     border-right: 4px solid white;
 }
 
+/* Page 13 */
+.page:nth-child(14) {
+    border-top: 4px solid white;
+    border-bottom: 4px solid white;
+    border-left: 4px solid white;
+    border-right: 2px solid white;
+}
+
+/* Page 14 */
+.page:nth-child(15) {
+    border-top: 4px solid white;
+    border-bottom: 4px solid white;
+    border-left: 2px solid white;
+    border-right: 4px solid white;
+}
+
 @media screen and (max-width: 600px) {
 
     .stf__parent {
